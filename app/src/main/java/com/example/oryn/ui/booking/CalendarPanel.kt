@@ -144,7 +144,8 @@ class CalendarPanel(
         val room = ((height - 24) / font / 28 - 1).toInt()
         // One line could only say how many there are.
         bars = narrow || room < 2
-        val lines = if (bars) 3 else room
+        // A line of color takes 10dp, and the padding and the date 58dp.
+        val lines = if (bars) ((height - 30 - 28 * font) / 10).toInt().coerceIn(1, 3) else room
         weeks.forEach { week ->
             val folded = week !in open
             val row = LinearLayout(context)
