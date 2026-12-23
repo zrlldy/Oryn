@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A meeting in a day of the month. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/spacing_xs"
+    android:background="@drawable/tile_white"
+    android:drawablePadding="@dimen/spacing_xs"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:paddingHorizontal="@dimen/spacing_sm"
+    android:paddingVertical="2dp"
+    android:textAppearance="?attr/textAppearanceLabelLarge"
+    tools:text="Retro" />

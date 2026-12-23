@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Someone to invite, or someone in a meeting with their answer. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="?attr/materialCardViewOutlinedStyle"
+    android:layout_width="88dp"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/person_fill"
+    app:cardCornerRadius="@dimen/radius_control"
+    app:cardForegroundColor="@android:color/transparent"
+    app:checkedIcon="@drawable/ic_check"
+    app:checkedIconMargin="6dp"
+    app:checkedIconSize="20dp"
+    app:checkedIconTint="@null"
+    app:strokeColor="@color/person_line"
+    app:strokeWidth="2dp">
+
+    <LinearLayout
+        android:id="@+id/column"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:importantForAccessibility="noHideDescendants"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_sm">
+
+        <ImageView
+            android:id="@+id/image_face"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:importantForAccessibility="no"
+            tools:src="@drawable/person_2" />
+
+        <TextView
+            android:id="@+id/text_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:lines="2"
+            android:textAppearance="?attr/textAppearanceLabelLarge"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="Demo Two" />
+
+        <TextView
+            android:id="@+id/text_answer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textAppearance="?attr/textAppearanceLabelMedium"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:visibility="gone"
+            tools:text="Coming" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

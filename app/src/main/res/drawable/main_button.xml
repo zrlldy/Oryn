@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A darker edge under the button. Pressed, the button sinks onto it. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item android:top="5dp">
+                <shape>
+                    <solid android:color="?attr/colorPrimary" />
+                    <corners android:radius="@dimen/radius_control" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item android:top="5dp">
+                <shape>
+                    <solid android:color="@color/purple_deep" />
+                    <corners android:radius="@dimen/radius_control" />
+                </shape>
+            </item>
+            <item android:bottom="5dp">
+                <shape>
+                    <solid android:color="?attr/colorPrimary" />
+                    <corners android:radius="@dimen/radius_control" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

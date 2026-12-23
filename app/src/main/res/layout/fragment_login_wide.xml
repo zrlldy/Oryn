@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Side by side, for wide and for landscape windows (see values-*/layouts.xml). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/lavender" android:baselineAligned="false" android:keepScreenOn="true" android:orientation="horizontal" android:padding="@dimen/panel_gap">
+    <include android:id="@+id/status" layout="@layout/view_status" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1103" />
+    <include android:id="@+id/form" layout="@layout/view_login_form" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="@dimen/panel_gap" android:layout_weight="603" />
+</LinearLayout>

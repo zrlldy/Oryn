@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The days that can be booked. A tablet shows them all, a phone scrolls sideways. -->
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fadingEdgeLength="32dp"
+    android:fillViewport="true"
+    android:requiresFadingEdge="horizontal"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:id="@+id/list_days"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/form_padding" />
+</HorizontalScrollView>

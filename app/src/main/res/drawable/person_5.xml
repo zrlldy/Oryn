@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Our own drawing: a person with beard. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <group>
+        <clip-path android:pathData="M1,24a23,23 0 1 0 46,0a23,23 0 1 0 -46,0z" />
+        <path android:fillColor="#D3CEFA" android:pathData="M0,0h48v48h-48z" />
+        <path android:fillColor="#F7CBAA" android:pathData="M20.500,26h7v8h-7z" />
+        <path android:fillColor="#25252D" android:pathData="M8,48c0,-11 6,-16 13,-16.500c1.500,2 4.500,2 6,0c7,0.500 13,5.500 13,16.500z" />
+        <path android:fillColor="#F7CBAA" android:pathData="M16,21a8,8 0 1 0 16,0a8,8 0 1 0 -16,0z" />
+        <path android:fillColor="#7A4A2B" android:pathData="M16,21.500c0,7 3,9.500 8,9.500s8,-2.500 8,-9.500c-1,2.500 -2.500,3 -4,2.500c-2,-0.800 -6,-0.800 -8,0c-1.500,0.500 -3,0 -4,-2.500z" />
+        <path android:fillColor="@color/ink" android:pathData="M19.9,21.5a1.1,1.1 0 1 0 2.2,0a1.1,1.1 0 1 0 -2.2,0zM25.9,21.5a1.1,1.1 0 1 0 2.2,0a1.1,1.1 0 1 0 -2.2,0z" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="1.200" android:strokeLineCap="round" android:pathData="M21.500,25.500c1.500,1.600 3.500,1.600 5,0" />
+    </group>
+    <path android:strokeColor="@android:color/white" android:strokeWidth="3" android:pathData="M1.500,24a22.500,22.500 0 1 0 45,0a22.500,22.500 0 1 0 -45,0z" />
+</vector>

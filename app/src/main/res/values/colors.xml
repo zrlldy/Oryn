@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The dashboard palette. See docs/design-system.md. -->
+<resources>
+    <color name="purple">#4E477E</color>
+    <color name="purple_mid">#7369B5</color>
+    <color name="lavender">#F3F1FF</color>
+    <color name="orange">#FEAD44</color>
+    <color name="yellow">#FFC903</color>
+    <color name="green">#49C481</color>
+    <color name="green_dark">#4F8F6E</color>
+    <color name="green_pale">#EBFFF4</color>
+    <color name="ink">#25252D</color>
+    <color name="ink_soft">#6A6A74</color>
+    <color name="hint">#878793</color>
+    <color name="line">#E5E5E5</color>
+
+    <!-- Meetings on the login screen: card, strip, and the part of the strip that has passed. -->
+    <color name="meeting_purple">#D9D5FB</color>
+    <color name="meeting_purple_strip">#BBB4F0</color>
+    <color name="meeting_yellow">#FFE9B0</color>
+    <color name="meeting_yellow_strip">#FFD777</color>
+    <color name="meeting_pink">#FFD9DF</color>
+    <color name="meeting_pink_strip">#FFB3BF</color>
+    <color name="meeting_pink_passed">#E9738A</color>
+
+    <color name="purple_deep">#37315F</color>
+    <color name="blush">#F58A7A</color>
+
+    <!-- Time in the week that has passed. -->
+    <color name="cell_out">#F9FBFC</color>
+</resources>

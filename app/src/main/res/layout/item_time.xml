@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.oryn.ui.booking.ChoiceButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Oryn.Choice"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_columnWeight="1"
+    android:layout_margin="@dimen/spacing_xs"
+    android:fontFeatureSettings="tnum"
+    android:maxLines="1"
+    android:minHeight="60dp"
+    tools:text="9:30" />

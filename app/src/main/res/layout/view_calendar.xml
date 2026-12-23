@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The week and the month in the schedule. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/spacing_md">
+
+    <!-- A heading for each day of the week. -->
+    <LinearLayout
+        android:id="@+id/row_days"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/form_padding"
+        android:layout_marginBottom="@dimen/spacing_xs"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <!-- As wide as the time column of item_row at any font size. -->
+        <TextView
+            android:id="@+id/space_times"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:fontFeatureSettings="tnum"
+            android:importantForAccessibility="no"
+            android:maxLines="1"
+            android:paddingHorizontal="@dimen/spacing_sm"
+            android:text="10:00 AM"
+            android:textAppearance="?attr/textAppearanceLabelLarge"
+            android:visibility="invisible"
+            tools:ignore="HardcodedText,Suspicious0dp" />
+
+        <LinearLayout
+            android:id="@+id/header_days"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal" />
+    </LinearLayout>
+
+    <!-- And one for each column of the month. -->
+    <LinearLayout
+        android:id="@+id/header_names"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/grid_padding"
+        android:layout_marginBottom="@dimen/spacing_xs"
+        android:importantForAccessibility="noHideDescendants"
+        android:orientation="horizontal" />
+
+    <LinearLayout
+        android:id="@+id/grid_month"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/grid_padding"
+        android:layout_weight="1"
+        android:orientation="vertical" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/list_rows"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/form_padding"
+        android:layout_weight="1"
+        android:fadingEdgeLength="32dp"
+        android:requiresFadingEdge="vertical"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_row" />
+
+    <!-- What a tap does, and what the colors mean. -->
+    <com.google.android.material.chip.ChipGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/form_padding"
+        android:layout_marginTop="12dp"
+        app:chipSpacingHorizontal="20dp"
+        app:chipSpacingVertical="@dimen/spacing_xs">
+
+        <TextView
+            android:id="@+id/text_hint"
+            style="@style/Widget.Oryn.Legend"
+            android:drawableStart="@null"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="Tap a free time to book it" />
+
+        <TextView
+            android:id="@+id/legend_free"
+            style="@style/Widget.Oryn.Legend"
+            android:drawableTint="?attr/colorFree"
+            android:text="@string/slot_free" />
+
+        <TextView
+            style="@style/Widget.Oryn.Legend"
+            android:drawableTint="?attr/colorPrimary"
+            android:text="@string/legend_yours" />
+
+        <TextView
+            style="@style/Widget.Oryn.Legend"
+            android:drawableTint="@color/orange"
+            android:text="@string/invited" />
+
+        <TextView
+            style="@style/Widget.Oryn.Legend"
+            android:drawableTint="@color/meeting_pink_passed"
+            android:text="@string/legend_others" />
+    </com.google.android.material.chip.ChipGroup>
+</LinearLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The logo and the clock. The status bar is hidden, so this is the only clock. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <!-- Half of the logo is white, so it needs a thin ring on this white pane. -->
+    <ImageView
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/circle"
+        android:backgroundTint="@color/line"
+        android:importantForAccessibility="no"
+        android:padding="1dp"
+        android:src="@drawable/logo" />
+
+    <!-- Both formats are the same, because the app always uses AM and PM. -->
+    <TextClock
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_md"
+        android:layout_weight="1"
+        android:fontFamily="sans-serif-light"
+        android:fontFeatureSettings="tnum"
+        android:format12Hour="h:mm a"
+        android:format24Hour="h:mm a"
+        android:gravity="end"
+        android:maxLines="1"
+        android:textColor="@color/ink"
+        android:textSize="24sp"
+        tools:text="5:08 PM" />
+</LinearLayout>

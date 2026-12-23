@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.oryn.ui.booking.DayButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Oryn.Choice"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:maxLines="2"
+    android:minWidth="48dp"
+    android:minHeight="76dp"
+    android:paddingTop="@dimen/spacing_sm"
+    android:paddingBottom="22dp"
+    android:textAppearance="?attr/textAppearanceLabelMedium"
+    app:backgroundTint="@color/segment_fill"
+    app:strokeWidth="0dp"
+    tools:text="Tue\n22" />

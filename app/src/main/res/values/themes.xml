@@ -1,0 +1,230 @@
+<resources>
+    <!-- Material 3 components in the dashboard palette. Light only, like the design it follows. See docs/design-system.md. -->
+    <style name="Theme.Oryn" parent="Theme.Material3Expressive.Light.NoActionBar">
+        <item name="android:windowBackground">@color/lavender</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/lavender</item>
+        <item name="colorOnPrimaryContainer">@color/purple</item>
+        <item name="colorSecondary">@color/purple_mid</item>
+        <item name="colorSecondaryContainer">@color/lavender</item>
+        <item name="colorOnSecondaryContainer">@color/purple</item>
+        <!-- Dialogs and menus stay white. -->
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorSurfaceBright">@android:color/white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/ink_soft</item>
+        <item name="colorSurfaceContainerLow">@android:color/white</item>
+        <item name="colorSurfaceContainer">@android:color/white</item>
+        <item name="colorSurfaceContainerHigh">@android:color/white</item>
+        <item name="colorSurfaceContainerHighest">@color/lavender</item>
+        <item name="colorOutline">@color/hint</item>
+        <item name="colorOutlineVariant">@color/line</item>
+        <item name="colorFree">@color/green</item>
+        <item name="colorOnFree">@color/ink</item>
+        <item name="colorBusy">@color/purple</item>
+        <item name="colorOnBusy">@android:color/white</item>
+        <item name="textInputStyle">@style/Widget.Oryn.Input</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Oryn.Dialog</item>
+        <item name="snackbarStyle">@style/Widget.Oryn.Snackbar</item>
+    </style>
+
+    <!-- For TimetableCell: a Material button that fills its half hour. -->
+    <style name="Widget.Oryn.TimetableCell" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="cornerRadius">@dimen/radius_tile</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">@dimen/cell_height</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+    </style>
+
+    <!-- A panel that holds cards or a form. -->
+    <style name="Widget.Oryn.Panel" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="cardCornerRadius">@dimen/radius_panel</item>
+    </style>
+
+    <style name="ShapeAppearance.Oryn.Panel" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_panel</item>
+    </style>
+
+    <style name="ShapeAppearance.Oryn.Control" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_control</item>
+    </style>
+
+    <style name="ShapeAppearance.Oryn.Tile" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_tile</item>
+    </style>
+
+    <!-- A dialog is a panel too. -->
+    <style name="ThemeOverlay.Oryn.Dialog" parent="ThemeOverlay.Material3Expressive.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/AlertDialog.Oryn</item>
+        <item name="buttonBarStyle">@style/Widget.Oryn.DialogBar</item>
+        <item name="dialogPreferredPadding">@dimen/form_padding</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Oryn.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Oryn.DialogButton.Back</item>
+    </style>
+
+    <!-- The buttons are as far from the bottom of the dialog as from its side: panel = control + form_padding. -->
+    <style name="Widget.Oryn.DialogBar" parent="Widget.AppCompat.ButtonBar">
+        <item name="android:paddingBottom">@dimen/dialog_bar_padding</item>
+    </style>
+
+    <!-- What the title of a dialog asks for is filled. The way back is not. -->
+    <style name="Widget.Oryn.DialogButton" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">@dimen/radius_control</item>
+    </style>
+
+    <style name="Widget.Oryn.DialogButton.Back" parent="Widget.Material3.Button.TextButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="AlertDialog.Oryn" parent="MaterialAlertDialog.Material3Expressive">
+        <item name="shapeAppearance">@style/ShapeAppearance.Oryn.Panel</item>
+    </style>
+
+    <style name="Widget.Oryn.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/ShapeAppearance.Oryn.Control</item>
+    </style>
+
+    <!-- The main action of a screen: a thick button that sinks when it is pressed. -->
+    <style name="Widget.Oryn.MainButton" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:background">@drawable/main_button</item>
+        <item name="backgroundTint">@null</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingBottom">5dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleMediumEmphasized</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+    </style>
+
+    <!-- The other answer, beside a main button and as high. -->
+    <style name="Widget.Oryn.SecondButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleMediumEmphasized</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="cornerRadius">@dimen/radius_control</item>
+        <item name="strokeColor">@color/line</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+
+    <!-- One of several answers: a day or a time. Filled when it is chosen. -->
+    <style name="Widget.Oryn.Choice" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:checkable">true</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+        <item name="android:textColor">@color/choice_text</item>
+        <item name="backgroundTint">@color/choice_fill</item>
+        <item name="cornerRadius">@dimen/radius_control</item>
+        <item name="strokeColor">@color/choice_line</item>
+        <item name="strokeWidth">2dp</item>
+        <!-- The screen decides what is chosen. -->
+        <item name="toggleCheckedStateOnClick">false</item>
+    </style>
+
+    <!-- Two or three answers on one track: Day, Week and Month, or 30 min and 1 hour. -->
+    <style name="Widget.Oryn.Segments" parent="Widget.Material3.MaterialButtonToggleGroup">
+        <item name="android:background">@drawable/track</item>
+        <item name="android:padding">4dp</item>
+        <item name="innerCornerSize">@dimen/radius_tile</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Oryn.Tile</item>
+        <item name="selectionRequired">true</item>
+        <item name="singleSelection">true</item>
+    </style>
+
+    <style name="Widget.Oryn.Segment" parent="Widget.Oryn.Choice">
+        <item name="android:minWidth">76dp</item>
+        <item name="backgroundTint">@color/segment_fill</item>
+        <item name="cornerRadius">@dimen/radius_tile</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="toggleCheckedStateOnClick">true</item>
+        <!-- The view models know what is checked. Restoring it would count as a tap. -->
+        <item name="android:saveEnabled">false</item>
+    </style>
+
+    <!-- A button inside a colored card. White, because the filled purple one is the main button of the screen. -->
+    <style name="Widget.Oryn.CardButton" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="backgroundTint">@android:color/white</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">@dimen/radius_tag</item>
+    </style>
+
+    <!-- Adds one more thing to a form, or opens a file. In line with the fields above it. -->
+    <style name="Widget.Oryn.Add" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:layout_marginStart">-16dp</item>
+        <item name="cornerRadius">@dimen/radius_control</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="icon">@drawable/ic_add</item>
+        <item name="iconTint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- An arrow, the search or a cross in a panel. -->
+    <style name="Widget.Oryn.IconButton" parent="">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">center</item>
+    </style>
+
+    <!-- Every text field. -->
+    <style name="Widget.Oryn.Input" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_control</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_control</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_control</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_control</item>
+    </style>
+
+    <!-- What a color in the calendar means. -->
+    <style name="Widget.Oryn.Legend" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawableStart">@drawable/dot</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Widget.Oryn.PanelTitle" parent="Widget.Oryn.Heading">
+        <item name="android:textAppearance">?attr/textAppearanceTitleLargeEmphasized</item>
+    </style>
+
+    <!-- The title of a group inside a panel. -->
+    <style name="Widget.Oryn.Heading" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleMediumEmphasized</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+</resources>

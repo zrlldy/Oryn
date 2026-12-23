@@ -1,0 +1,4 @@
+<resources>
+    <item name="fragment_booking" type="layout">@layout/fragment_booking_wide</item>
+    <item name="fragment_meeting" type="layout">@layout/fragment_meeting_wide</item>
+</resources>

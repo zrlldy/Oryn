@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Our own drawing: the door of the room. Asleep: the room is closed. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:strokeColor="@color/ink" android:strokeWidth="4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,106v8h-5M70,106v8h5" />
+    <path android:fillColor="@android:color/white" android:pathData="M44,14h32a16,16 0 0 1 16,16v62a16,16 0 0 1 -16,16h-32a16,16 0 0 1 -16,-16v-62a16,16 0 0 1 16,-16z" />
+    <path android:fillColor="@color/orange" android:pathData="M44,19h32a11,11 0 0 1 11,11v62a11,11 0 0 1 -11,11h-32a11,11 0 0 1 -11,-11v-62a11,11 0 0 1 11,-11z" />
+    <path android:strokeColor="#F09A2A" android:strokeWidth="2.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M47,68h26a6,6 0 0 1 6,6v15a6,6 0 0 1 -6,6h-26a6,6 0 0 1 -6,-6v-15a6,6 0 0 1 6,-6z" />
+    <path android:strokeColor="@color/ink" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M46,45c2,3 7,3 9,0M65,45c2,3 7,3 9,0" />
+    <path android:fillColor="@color/blush" android:pathData="M40.4,53a3.6,3.6 0 1 0 7.2,0a3.6,3.6 0 1 0 -7.2,0zM72.4,53a3.6,3.6 0 1 0 7.2,0a3.6,3.6 0 1 0 -7.2,0z" />
+    <path android:fillColor="@color/ink" android:pathData="M57.6,56a2.4,2.4 0 1 0 4.8,0a2.4,2.4 0 1 0 -4.8,0z" />
+    <path android:fillColor="@color/purple_mid" android:pathData="M30,24c4,-16 22,-22 40,-17c12,3 22,10 28,19l-10,2c-4,-4 -8,-6 -12,-7l12,4z" />
+    <path android:fillColor="@android:color/white" android:pathData="M32.5,20h55a4.5,4.5 0 0 1 4.5,4.5v0a4.5,4.5 0 0 1 -4.5,4.5h-55a4.5,4.5 0 0 1 -4.5,-4.5v0a4.5,4.5 0 0 1 4.5,-4.5zM93.5,28a5.5,5.5 0 1 0 11,0a5.5,5.5 0 1 0 -11,0z" />
+    <path android:strokeColor="@color/purple" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M100,58h8l-8,9h8M110,42h6l-6,7h6" />
+</vector>

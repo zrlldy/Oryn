@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Between two buttons. Used as a divider, so that it is gone when only one of them is there. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <size android:width="12dp" android:height="12dp" />
+</shape>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The meetings in the room: a day, a week, a month, or the ones that a search finds. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Oryn.Panel"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/form_padding">
+
+        <!-- One row, or two in a narrow window. -->
+        <LinearLayout
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/form_padding"
+            android:paddingEnd="@dimen/form_padding"
+            android:paddingBottom="@dimen/spacing_md">
+
+            <LinearLayout
+                android:id="@+id/row_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:minHeight="56dp"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/button_previous"
+                    style="@style/Widget.Oryn.IconButton"
+                    android:contentDescription="@string/earlier_days"
+                    android:src="@drawable/ic_arrow_left" />
+
+                <ImageButton
+                    android:id="@+id/button_next"
+                    style="@style/Widget.Oryn.IconButton"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:contentDescription="@string/later_days"
+                    android:src="@drawable/ic_arrow_right" />
+
+                <TextView
+                    android:id="@+id/text_period"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/spacing_sm"
+                    android:layout_weight="1"
+                    android:accessibilityHeading="true"
+                    android:accessibilityLiveRegion="polite"
+                    android:textAppearance="?attr/textAppearanceTitleLargeEmphasized"
+                    android:textColor="?attr/colorOnSurface"
+                    tools:targetApi="28"
+                    tools:text="Tuesday 22 December" />
+
+                <ImageButton
+                    android:id="@+id/button_search"
+                    style="@style/Widget.Oryn.IconButton"
+                    android:contentDescription="@string/search_meetings"
+                    android:src="@drawable/ic_search" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/group_mode"
+                style="@style/Widget.Oryn.Segments"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_sm">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/mode_day"
+                    style="@style/Widget.Oryn.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/view_day" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/mode_week"
+                    style="@style/Widget.Oryn.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/view_week" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/mode_month"
+                    style="@style/Widget.Oryn.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/view_month" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/form_padding"
+            android:paddingEnd="@dimen/spacing_md"
+            android:paddingBottom="@dimen/spacing_md"
+            android:visibility="gone">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="@string/search_hint">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edit_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:imeOptions="actionSearch|flagNoExtractUi"
+                    android:importantForAutofill="no"
+                    android:inputType="text"
+                    android:maxLength="40"
+                    android:saveEnabled="false"
+                    tools:targetApi="26" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <ImageButton
+                android:id="@+id/button_close_search"
+                style="@style/Widget.Oryn.IconButton"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:layout_marginTop="6dp"
+                android:contentDescription="@string/close_search"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+
+        <include
+            android:id="@+id/days"
+            layout="@layout/view_days"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp" />
+
+        <com.example.oryn.ui.FadingScrollView
+            android:id="@+id/scroll_timeline"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <com.example.oryn.ui.DayTimeline
+                android:id="@+id/timeline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/panel_padding"
+                android:paddingBottom="@dimen/panel_padding" />
+        </com.example.oryn.ui.FadingScrollView>
+
+        <include
+            android:id="@+id/calendar"
+            layout="@layout/view_calendar"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:visibility="gone" />
+
+        <com.example.oryn.ui.FadingScrollView
+            android:id="@+id/scroll_results"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/list_results"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/form_padding"
+                android:paddingBottom="@dimen/spacing_md" />
+        </com.example.oryn.ui.FadingScrollView>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

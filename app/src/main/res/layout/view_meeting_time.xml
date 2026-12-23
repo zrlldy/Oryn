@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- When: the day, how long, and a button for each half hour. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Oryn.Panel"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.example.oryn.ui.FadingScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/form_padding"
+            android:paddingBottom="@dimen/grid_padding">
+
+            <!-- One row, or two in a narrow window. -->
+            <LinearLayout
+                android:id="@+id/header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/form_padding"
+                android:paddingBottom="@dimen/spacing_md">
+
+                <TextView
+                    android:id="@+id/text_pick"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/spacing_sm"
+                    android:layout_weight="1"
+                    android:accessibilityHeading="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="56dp"
+                    android:text="@string/pick_time"
+                    android:textAppearance="?attr/textAppearanceTitleLargeEmphasized"
+                    android:textColor="?attr/colorOnSurface"
+                    tools:targetApi="28" />
+
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/group_length"
+                    style="@style/Widget.Oryn.Segments"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/length_half"
+                        style="@style/Widget.Oryn.Segment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/half_hour" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/length_hour"
+                        style="@style/Widget.Oryn.Segment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/one_hour" />
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+            </LinearLayout>
+
+            <include
+                android:id="@+id/days"
+                layout="@layout/view_days"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                style="@style/Widget.Oryn.Heading"
+                android:layout_marginStart="@dimen/form_padding"
+                android:layout_marginTop="@dimen/spacing_lg"
+                android:layout_marginBottom="@dimen/spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/morning"
+                tools:targetApi="28" />
+
+            <GridLayout
+                android:id="@+id/grid_morning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/grid_padding" />
+
+            <TextView
+                style="@style/Widget.Oryn.Heading"
+                android:layout_marginStart="@dimen/form_padding"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="@dimen/spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/afternoon"
+                tools:targetApi="28" />
+
+            <GridLayout
+                android:id="@+id/grid_afternoon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/grid_padding" />
+        </LinearLayout>
+    </com.example.oryn.ui.FadingScrollView>
+</com.google.android.material.card.MaterialCardView>

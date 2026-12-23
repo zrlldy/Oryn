@@ -1,0 +1,178 @@
+<resources>
+    <string name="app_name">Oryn</string>
+    <string name="menu_settings">Settings</string>
+    <string name="default_room_name">Conference Room</string>
+
+    <!-- The room and its hours, on login and after it -->
+    <string name="status_available">Available</string>
+    <string name="status_in_use">In use</string>
+    <string name="status_closed">Closed</string>
+    <string name="until_time">Until %1$s</string>
+    <string name="opens_at">Opens at %1$s</string>
+    <string name="time_range">%1$s to %2$s</string>
+    <string name="time_length">%1$s · %2$s</string>
+    <string name="minutes">%1$d min</string>
+    <string name="hours">%1$s h</string>
+    <string name="today">Today</string>
+    <string name="now">Now</string>
+    <string name="chosen">Chosen</string>
+    <string name="book">Book</string>
+    <string name="slot_free">Free</string>
+    <plurals name="free_times_left">
+        <item quantity="one">%1$d free time left</item>
+        <item quantity="other">%1$d free times left</item>
+    </plurals>
+    <string name="fully_booked">Fully booked</string>
+    <string name="closed_today">Closed for today</string>
+    <plurals name="meetings_ended">
+        <item quantity="one">%1$d meeting ended</item>
+        <item quantity="other">%1$d meetings ended</item>
+    </plurals>
+    <string name="earlier">Earlier</string>
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="no_meetings_today">No meetings today</string>
+    <string name="no_meetings_day">No meetings on this day</string>
+    <string name="more_people">+%1$d</string>
+
+    <!-- Login -->
+    <string name="welcome">Welcome</string>
+    <string name="log_in_to_book">Log in to book this room</string>
+    <string name="log_in_to_book_at">Log in to book %1$s</string>
+    <string name="username">Username</string>
+    <string name="pin">4-digit PIN</string>
+    <string name="action_log_in">Log in</string>
+    <string name="no_employees">Add employees in Settings first</string>
+    <string name="timeline_meeting">Meeting</string>
+    <string name="meeting_ended">Ended</string>
+    <string name="meeting_now">In progress</string>
+    <string name="meeting_booked">Booked</string>
+    <plurals name="meeting_people">
+        <item quantity="one">%1$s, %2$d person</item>
+        <item quantity="other">%1$s, %2$d people</item>
+    </plurals>
+    <string name="error_wrong_login">Wrong username or PIN</string>
+    <string name="error_wrong_pin">Wrong PIN. Try again.</string>
+    <string name="error_locked">Too many wrong tries. Try again in %1$d seconds.</string>
+    <string name="error_pin_length">Enter 4 digits</string>
+
+    <!-- Schedule -->
+    <string name="view_day">Day</string>
+    <string name="view_week">Week</string>
+    <string name="view_month">Month</string>
+    <string name="earlier_days">Earlier days</string>
+    <string name="later_days">Later days</string>
+    <plurals name="day_meetings">
+        <item quantity="one">%1$s, %2$d meeting</item>
+        <item quantity="other">%1$s, %2$d meetings</item>
+    </plurals>
+    <string name="now_time">Now, %1$s</string>
+    <string name="slot_past">Past</string>
+    <string name="more_meetings">%1$d more</string>
+    <string name="legend_yours">Yours</string>
+    <string name="legend_others">Others</string>
+    <string name="hint_week">Tap a free time to book it</string>
+    <string name="hint_month">Tap a day to see its hours</string>
+    <string name="search_meetings">Search meetings</string>
+    <string name="search_hint">Find a meeting or a person</string>
+    <string name="close_search">Close search</string>
+    <string name="no_results">No meetings found</string>
+    <string name="no_results_hint">Try another title or name</string>
+
+    <!-- A meeting -->
+    <string name="you">You</string>
+    <string name="invited">Invited</string>
+    <string name="not_invited">Not invited</string>
+    <string name="meeting_of">Meeting of %1$s</string>
+    <string name="your_meeting">Your meeting</string>
+    <string name="your_booking">booked by you</string>
+    <string name="booked_by">Booked by %1$s</string>
+    <string name="invitation_from">invitation from %1$s</string>
+    <string name="with_people">with %1$s</string>
+    <string name="booked_it">Booked it</string>
+    <string name="coming">Coming</string>
+    <string name="not_coming">Can\'t come</string>
+    <string name="no_answer">No answer</string>
+    <string name="notes">Notes</string>
+    <string name="topics">Topics</string>
+    <string name="files">Files</string>
+    <string name="cannot_open_file">This file cannot be opened on this tablet</string>
+    <string name="accept">I\'m coming</string>
+    <string name="accept_title">I\'m coming to %1$s</string>
+    <string name="decline_title">I can\'t come to %1$s</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="cancel_meeting">Cancel meeting</string>
+    <string name="cancel_title">Cancel this meeting?</string>
+    <string name="tell_cancelled">Your guests get no message. Please tell them.</string>
+    <string name="keep_meeting">Keep it</string>
+
+    <!-- You -->
+    <string name="hello">Hi, %1$s</string>
+    <plurals name="meetings_left">
+        <item quantity="one">%1$d meeting left today</item>
+        <item quantity="other">%1$d meetings left today</item>
+    </plurals>
+    <string name="no_more_meetings">No more meetings for you today</string>
+    <string name="up_next">Up next</string>
+    <string name="invitations">Invitations</string>
+    <string name="from_person">From %1$s</string>
+    <string name="later">Later</string>
+    <string name="your_meetings">Your meetings</string>
+    <string name="no_meetings_yet">Nothing planned yet</string>
+    <string name="no_meetings_hint">Tap a free time in the schedule to book it</string>
+    <string name="book_now">Book now</string>
+    <string name="book_at">Book %1$s</string>
+    <string name="action_log_out">Log out</string>
+    <string name="undo">Undo</string>
+    <string name="accepted_message">You are coming to %1$s</string>
+    <string name="declined_message">You can\'t come to %1$s</string>
+    <string name="cancelled_message">Cancelled %1$s</string>
+    <string name="booked_message">Booked!</string>
+
+    <!-- Booking form -->
+    <string name="new_meeting">New meeting</string>
+    <string name="edit_meeting">Edit meeting</string>
+    <string name="booking_as">Booking as %1$s</string>
+    <string name="not_booked_yet">Not booked yet</string>
+    <string name="not_saved_yet">Not saved yet</string>
+    <string name="no_longer_free">%1$s is no longer free</string>
+    <string name="pick_time">Pick a time</string>
+    <string name="half_hour">30 min</string>
+    <string name="one_hour">1 hour</string>
+    <string name="morning">Morning</string>
+    <string name="afternoon">Afternoon</string>
+    <string name="subject">What is it about?</string>
+    <string name="add_details">Add topics, notes or files</string>
+    <string name="private_details">Only you and your guests see these</string>
+    <string name="topic_number">Topic %1$d</string>
+    <string name="add_topic">Add topic</string>
+    <string name="add_file">Add file</string>
+    <string name="remove_file">Remove %1$s</string>
+    <string name="guests">Who is coming?</string>
+    <string name="no_other_employees">Add more employees in Settings to invite them</string>
+    <string name="tell_guests">They see it when they log in here. Tell them too.</string>
+    <string name="tell_guests_again">They must answer again for the new time. Tell them too.</string>
+    <string name="save_changes">Save changes</string>
+
+    <!-- Settings -->
+    <string name="create_admin_pin">Create an admin PIN</string>
+    <string name="enter_admin_pin">Enter the admin PIN</string>
+    <string name="action_back">Back</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_save">Save</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_add_employee">Add employee</string>
+    <string name="room">Room</string>
+    <string name="room_name">Room name</string>
+    <string name="saved">Saved</string>
+    <string name="employees">Employees</string>
+    <string name="employees_empty">No employees yet. Add the first one below.</string>
+    <string name="new_employee">New employee</string>
+    <string name="employee_name">Employee name</string>
+    <string name="name_help">They log in with this name</string>
+    <string name="remove_employee">Remove %1$s</string>
+    <string name="remove_message">This also cancels their meetings.</string>
+    <string name="error_name_empty">Enter a name</string>
+    <string name="error_name_taken">This name is already added</string>
+</resources>

@@ -1,0 +1,32 @@
+<resources>
+    <!-- Spacing scale, 4dp grid. -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Corners. Where one shape holds another: outer radius = inner radius + the padding between them.
+         Panel = card + panel_padding, and = control + form_padding. Card = tile + card_padding. Control = tag + spacing_sm.
+         Larger panels in values-w600dp. -->
+    <dimen name="radius_panel">36dp</dimen>
+    <dimen name="radius_card">24dp</dimen>
+    <dimen name="radius_control">16dp</dimen>
+    <dimen name="radius_tile">12dp</dimen>
+    <dimen name="radius_tag">8dp</dimen>
+    <dimen name="panel_padding">12dp</dimen>
+    <dimen name="form_padding">20dp</dimen>
+    <!-- form_padding less the 4dp that times and days of the month keep around themselves. -->
+    <dimen name="grid_padding">16dp</dimen>
+    <!-- form_padding less the 14dp that Material keeps under the buttons of a dialog. -->
+    <dimen name="dialog_bar_padding">6dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <!-- Around and between the panels. -->
+    <dimen name="panel_gap">12dp</dimen>
+    <dimen name="mascot_size">72dp</dimen>
+
+    <dimen name="cell_height">48dp</dimen>
+
+    <!-- Full width below the status field; narrower beside it (values-land, values-w840dp). -->
+    <dimen name="login_form_width">840dp</dimen>
+</resources>

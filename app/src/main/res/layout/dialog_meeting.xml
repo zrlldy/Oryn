@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A meeting: when it is, who comes, and what it is about. Guests answer their invitation here. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- In the color of the meeting. -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_when"
+        style="?attr/materialCardViewFilledStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/panel_padding"
+        android:layout_marginTop="@dimen/panel_padding"
+        android:layout_marginBottom="@dimen/spacing_sm"
+        app:cardCornerRadius="@dimen/radius_card">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/card_padding">
+
+            <!-- As high as the texts, so that the card has the same padding on every side of it. -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/tile_white"
+                android:gravity="center"
+                android:importantForAccessibility="noHideDescendants"
+                android:minWidth="64dp"
+                android:minHeight="64dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/spacing_sm">
+
+                <TextView
+                    android:id="@+id/text_day"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceLabelLarge"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    tools:text="Tue" />
+
+                <TextView
+                    android:id="@+id/text_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceHeadlineSmallEmphasized"
+                    android:textColor="?attr/colorOnSurface"
+                    tools:text="22" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/text_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityHeading="true"
+                    android:textAppearance="?attr/textAppearanceHeadlineSmallEmphasized"
+                    android:textColor="?attr/colorOnSurface"
+                    tools:targetApi="28"
+                    tools:text="New website" />
+
+                <TextView
+                    android:id="@+id/text_when"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceBodyLarge"
+                    android:textColor="?attr/colorOnSurface"
+                    tools:text="Tuesday 22 December, 1:00 to 1:30 PM" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/button_close"
+                style="@style/Widget.Oryn.IconButton"
+                android:layout_gravity="top"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:contentDescription="@string/close"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Gives way when the dialog is as high as the screen, so that the buttons stay in sight. -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+
+        <com.example.oryn.ui.FadingScrollView
+            android:id="@+id/part_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- A person stands 8dp inside their place, and a check box 7dp. Both start in line with the texts. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/form_padding"
+                android:paddingBottom="@dimen/form_padding">
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/list_people"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-8dp"
+                    app:chipSpacing="@dimen/spacing_xs" />
+
+                <TextView
+                    android:id="@+id/heading_notes"
+                    style="@style/Widget.Oryn.Heading"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:accessibilityHeading="true"
+                    android:text="@string/notes"
+                    tools:targetApi="28" />
+
+                <TextView
+                    android:id="@+id/text_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:textAppearance="?attr/textAppearanceBodyLarge"
+                    android:textColor="?attr/colorOnSurface"
+                    tools:text="Bring the numbers." />
+
+                <TextView
+                    android:id="@+id/heading_agenda"
+                    style="@style/Widget.Oryn.Heading"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    android:accessibilityHeading="true"
+                    android:text="@string/topics"
+                    tools:targetApi="28" />
+
+                <LinearLayout
+                    android:id="@+id/list_agenda"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-7dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/heading_files"
+                    style="@style/Widget.Oryn.Heading"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    android:accessibilityHeading="true"
+                    android:text="@string/files"
+                    tools:targetApi="28" />
+
+                <LinearLayout
+                    android:id="@+id/list_files"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </com.example.oryn.ui.FadingScrollView>
+
+        <!-- The question before a meeting is cancelled. -->
+        <LinearLayout
+            android:id="@+id/part_cancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/form_padding"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/text_ask"
+                android:focusable="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:accessibilityHeading="true"
+                android:gravity="center"
+                android:text="@string/cancel_title"
+                android:textAppearance="?attr/textAppearanceHeadlineSmallEmphasized"
+                android:textColor="?attr/colorOnSurface"
+                tools:targetApi="28" />
+
+            <TextView
+                android:id="@+id/text_tell"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:gravity="center"
+                android:text="@string/tell_cancelled"
+                android:textAppearance="?attr/textAppearanceBodyLarge"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/row_buttons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/form_padding"
+        android:layout_marginBottom="@dimen/form_padding"
+        android:divider="@drawable/gap"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:showDividers="middle">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_second"
+            style="@style/Widget.Oryn.SecondButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="Cancel meeting" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_first"
+            style="@style/Widget.Oryn.MainButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="Edit" />
+    </LinearLayout>
+</LinearLayout>

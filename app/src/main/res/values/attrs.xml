@@ -1,0 +1,7 @@
+<resources>
+    <!-- The room state. Material 3 has no roles for these. -->
+    <attr name="colorFree" format="color" />
+    <attr name="colorOnFree" format="color" />
+    <attr name="colorBusy" format="color" />
+    <attr name="colorOnBusy" format="color" />
+</resources>
